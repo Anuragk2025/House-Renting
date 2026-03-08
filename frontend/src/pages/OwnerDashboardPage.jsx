@@ -5,6 +5,7 @@ import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { apiClient, parseApiError } from "@/api/client";
 import { toast } from "@/components/ui/sonner";
+import { formatIndianShortCurrency } from "@/lib/currency";
 
 const statusBadge = {
   approved: "bg-emerald-100 text-emerald-900",
@@ -110,7 +111,7 @@ export const OwnerDashboardPage = () => {
                   <Badge className={statusBadge[property.status]} data-testid={`owner-property-status-${property.id}`}>{property.status}</Badge>
                 </div>
                 <p className="mt-2 text-sm text-stone-600" data-testid={`owner-property-location-${property.id}`}>{property.location}</p>
-                <p className="mt-2 text-sm font-medium text-emerald-900" data-testid={`owner-property-price-${property.id}`}>${property.price.toLocaleString()}/month</p>
+                <p className="mt-2 text-sm font-medium text-emerald-900" data-testid={`owner-property-price-${property.id}`}>{formatIndianShortCurrency(property.price)}/month</p>
                 <div className="mt-4 flex gap-2">
                   <Button asChild variant="outline" className="rounded-sm" data-testid={`owner-edit-property-link-${property.id}`}>
                     <Link to={`/properties/${property.id}/edit`}>

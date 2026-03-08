@@ -2,6 +2,7 @@ import { Bath, BedDouble, Heart, MapPin } from "lucide-react";
 import { Link } from "react-router-dom";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
+import { formatIndianShortCurrency } from "@/lib/currency";
 
 const statusStyles = {
   approved: "bg-emerald-100 text-emerald-900",
@@ -58,7 +59,7 @@ export const PropertyCard = ({ property, isFavorite, onToggleFavorite, onBookNow
 
         <div className="flex items-center justify-between gap-3 border-t border-stone-200 pt-4">
           <p className="text-lg font-semibold text-emerald-900" data-testid={`property-price-${property.id}`}>
-            ${property.price.toLocaleString()}/mo
+            {formatIndianShortCurrency(property.price)}/mo
           </p>
           <div className="flex gap-2">
             <Button asChild variant="outline" className="rounded-sm" data-testid={`property-view-details-link-${property.id}`}>

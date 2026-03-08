@@ -8,6 +8,7 @@ import { useAuth } from "@/context/AuthContext";
 import { useFavorites } from "@/context/FavoritesContext";
 import { apiClient, parseApiError } from "@/api/client";
 import { toast } from "@/components/ui/sonner";
+import { formatIndianShortCurrency } from "@/lib/currency";
 
 const statusStyles = {
   approved: "bg-emerald-100 text-emerald-900",
@@ -68,7 +69,7 @@ export const PropertyDetailPage = () => {
             <Badge className={statusStyles[property.status]} data-testid="property-detail-status">{property.status}</Badge>
           </div>
           <p className="flex items-center gap-2 text-sm text-stone-600" data-testid="property-detail-location"><MapPin className="h-4 w-4" /> {property.location}</p>
-          <p className="text-2xl font-semibold text-emerald-900" data-testid="property-detail-price">${property.price.toLocaleString()}/month</p>
+          <p className="text-2xl font-semibold text-emerald-900" data-testid="property-detail-price">{formatIndianShortCurrency(property.price)}/month</p>
 
           <div className="grid grid-cols-2 gap-4 text-sm text-stone-700">
             <p className="flex items-center gap-2" data-testid="property-detail-bedrooms"><BedDouble className="h-4 w-4" /> {property.bedrooms} bedrooms</p>

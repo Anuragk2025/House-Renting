@@ -88,7 +88,7 @@ export const HomePage = () => {
               Find a home that feels designed for your next chapter.
             </h1>
             <p className="max-w-2xl text-sm text-stone-100 sm:text-base" data-testid="hero-subtitle">
-              Browse verified rental listings, filter by location and budget, and request bookings in one smooth workflow.
+              Browse verified Indian rental listings, filter by city and budget, and request bookings in one smooth workflow.
             </p>
             <div className="flex flex-wrap gap-3">
               <Button data-testid="hero-explore-button" className="rounded-sm bg-emerald-900 px-7 py-6 text-white hover:bg-emerald-800" onClick={() => document.getElementById("listing-section")?.scrollIntoView({ behavior: "smooth" })}>
@@ -112,7 +112,7 @@ export const HomePage = () => {
           <div className="rounded-sm border border-stone-200 bg-white p-6" data-testid="value-prop-discovery">
             <Building2 className="h-5 w-5 text-emerald-900" />
             <h2 className="mt-4 text-lg font-semibold text-stone-900">Smart Discovery</h2>
-            <p className="mt-2 text-sm text-stone-600">Filter by location, budget, and type to quickly shortlist homes that fit.</p>
+            <p className="mt-2 text-sm text-stone-600">Filter by Mumbai, Bengaluru, Delhi, Pune and more to shortlist homes that fit.</p>
           </div>
           <div className="rounded-sm border border-stone-200 bg-white p-6" data-testid="value-prop-booking">
             <Sparkles className="h-5 w-5 text-emerald-900" />

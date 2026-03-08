@@ -3,6 +3,7 @@ import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { apiClient, parseApiError } from "@/api/client";
 import { toast } from "@/components/ui/sonner";
+import { formatIndianShortCurrency } from "@/lib/currency";
 
 export const AdminDashboardPage = () => {
   const [pendingProperties, setPendingProperties] = useState([]);
@@ -85,7 +86,7 @@ export const AdminDashboardPage = () => {
                 </div>
                 <p className="mt-2 text-sm text-stone-600" data-testid={`admin-pending-location-${property.id}`}>{property.location}</p>
                 <p className="mt-1 text-sm text-stone-600" data-testid={`admin-pending-owner-${property.id}`}>Owner: {property.owner_name}</p>
-                <p className="mt-1 text-sm font-medium text-emerald-900" data-testid={`admin-pending-price-${property.id}`}>${property.price.toLocaleString()}/month</p>
+                <p className="mt-1 text-sm font-medium text-emerald-900" data-testid={`admin-pending-price-${property.id}`}>{formatIndianShortCurrency(property.price)}/month</p>
                 <p className="mt-3 text-sm text-stone-700" data-testid={`admin-pending-description-${property.id}`}>{property.description}</p>
                 <div className="mt-4 flex gap-2">
                   <Button className="rounded-sm bg-emerald-900 hover:bg-emerald-800" onClick={() => updateStatus(property.id, "approved")} data-testid={`admin-approve-button-${property.id}`}>

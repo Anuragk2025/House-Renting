@@ -12,7 +12,7 @@ const emptyForm = {
   description: "",
   location: "",
   price: "",
-  property_type: "Apartment",
+  property_type: "Flat",
   bedrooms: "1",
   bathrooms: "1",
   amenities: "",
@@ -106,7 +106,7 @@ export const PropertyFormPage = () => {
           {isEdit ? "Edit listing" : "Create a new listing"}
         </h1>
         <p className="mt-2 text-sm text-stone-600" data-testid="property-form-description">
-          Add complete property details to help tenants discover and book faster.
+          Add complete property details to help tenants across Indian cities discover and book faster.
         </p>
 
         <form className="mt-8 grid gap-5" onSubmit={handleSubmit} data-testid="property-form">
@@ -123,11 +123,11 @@ export const PropertyFormPage = () => {
           <div className="grid gap-5 md:grid-cols-2">
             <div className="space-y-2">
               <label className="text-xs uppercase tracking-[0.18em] text-stone-500">Location</label>
-              <Input data-testid="property-form-location-input" required value={formData.location} onChange={(event) => onChange("location", event.target.value)} className="rounded-sm" />
+              <Input data-testid="property-form-location-input" required value={formData.location} onChange={(event) => onChange("location", event.target.value)} className="rounded-sm" placeholder="e.g. Bengaluru, Mumbai, Pune" />
             </div>
             <div className="space-y-2">
-              <label className="text-xs uppercase tracking-[0.18em] text-stone-500">Monthly price (USD)</label>
-              <Input data-testid="property-form-price-input" required min="1" type="number" value={formData.price} onChange={(event) => onChange("price", event.target.value)} className="rounded-sm" />
+              <label className="text-xs uppercase tracking-[0.18em] text-stone-500">Monthly rent (INR)</label>
+              <Input data-testid="property-form-price-input" required min="1" type="number" value={formData.price} onChange={(event) => onChange("price", event.target.value)} className="rounded-sm" placeholder="e.g. 45000" />
             </div>
           </div>
 
@@ -154,7 +154,7 @@ export const PropertyFormPage = () => {
 
           <div className="space-y-2">
             <label className="text-xs uppercase tracking-[0.18em] text-stone-500">Amenities (comma separated)</label>
-            <Input data-testid="property-form-amenities-input" value={formData.amenities} onChange={(event) => onChange("amenities", event.target.value)} className="rounded-sm" placeholder="Parking, Gym, Elevator" />
+            <Input data-testid="property-form-amenities-input" value={formData.amenities} onChange={(event) => onChange("amenities", event.target.value)} className="rounded-sm" placeholder="Lift, Power Backup, Security, Metro Nearby" />
           </div>
 
           <div className="space-y-2">

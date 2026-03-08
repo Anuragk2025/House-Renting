@@ -63,3 +63,10 @@ Build a full-stack House Rent Management System where users can browse rental pr
 1. Implement pagination + sorting across `/properties`, owner listings, and bookings.
 2. Add robust frontend validation messages for all forms (auth/property/booking).
 3. Add booking cancellation flow for tenants with audit-safe status transitions.
+
+
+## Latest Enhancement — India Localization
+- Currency display changed to **₹ short format** across cards/details/dashboards (e.g., ₹85K, ₹1.2L, ₹1Cr).
+- Property ecosystem localized for India: updated property types to **Flat, Independent House, PG, Villa, Studio, Builder Floor**.
+- Filters/forms updated for Indian city and rent context (Mumbai/Bengaluru style placeholders, INR labels).
+- Existing demo/property data localized to Indian titles, cities, amenities, and realistic monthly INR rent values.

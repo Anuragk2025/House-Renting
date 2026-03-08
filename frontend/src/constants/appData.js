@@ -7,4 +7,6 @@ export const FALLBACK_PROPERTY_IMAGES = [
   "https://images.unsplash.com/photo-1708113388262-17fdf0e21205?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA2MTJ8MHwxfHNlYXJjaHwyfHxtb2Rlcm4lMjBsdXh1cnklMjBsaXZpbmclMjByb29tJTIwc3VubGl0fGVufDB8fHx8MTc3Mjk2MzAyNHww&ixlib=rb-4.1.0&q=85",
 ];
 
-export const PROPERTY_TYPES = ["Apartment", "House", "Studio", "Villa", "Condo"];
+export const PROPERTY_TYPES = ["Flat", "Independent House", "PG", "Villa", "Studio", "Builder Floor"];
+
+export const INDIAN_CITY_HINTS = ["Mumbai", "Bengaluru", "Delhi", "Pune", "Hyderabad", "Chennai"];

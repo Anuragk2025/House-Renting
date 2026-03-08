@@ -95,7 +95,7 @@ def test_tenant_cannot_create_property(api_client, base_url, test_data):
         "description": "This description is long enough to pass validation constraints.",
         "location": "Austin",
         "price": 1800,
-        "property_type": "Apartment",
+        "property_type": "Flat",
         "bedrooms": 2,
         "bathrooms": 1,
         "amenities": ["Gym"],
@@ -116,7 +116,7 @@ def test_owner_create_property_then_admin_approve_and_public_get(api_client, bas
         "description": "A modern loft with excellent natural light, close to transit and shops.",
         "location": "Seattle",
         "price": 3200,
-        "property_type": "Condo",
+        "property_type": "Flat",
         "bedrooms": 2,
         "bathrooms": 2,
         "amenities": ["Parking", "Elevator"],
@@ -161,7 +161,7 @@ def test_owner_create_property_then_admin_approve_and_public_get(api_client, bas
 def test_public_search_filters_include_approved_property(api_client, base_url, test_data):
     response = api_client.get(
         f"{base_url}/api/properties",
-        params={"location": "Seattle", "search": "Skyline", "property_type": "Condo"},
+        params={"location": "Seattle", "search": "Skyline", "property_type": "Flat"},
     )
     assert response.status_code == 200
     data = response.json()

@@ -1,7 +1,7 @@
 import { Search } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
-import { PROPERTY_TYPES } from "@/constants/appData";
+import { INDIAN_CITY_HINTS, PROPERTY_TYPES } from "@/constants/appData";
 
 export const PropertyFilters = ({ filters, onChange, onSearch, onClear, showFavoritesOnly, onToggleFavorites }) => {
   return (
@@ -16,14 +16,14 @@ export const PropertyFilters = ({ filters, onChange, onSearch, onClear, showFavo
         />
         <Input
           data-testid="filter-location-input"
-          placeholder="Location"
+          placeholder={`City (e.g. ${INDIAN_CITY_HINTS[0]})`}
           value={filters.location}
           onChange={(event) => onChange("location", event.target.value)}
           className="rounded-sm"
         />
         <Input
           data-testid="filter-min-price-input"
-          placeholder="Min Price"
+          placeholder="Min Rent (₹)"
           type="number"
           min="0"
           value={filters.min_price}
@@ -32,7 +32,7 @@ export const PropertyFilters = ({ filters, onChange, onSearch, onClear, showFavo
         />
         <Input
           data-testid="filter-max-price-input"
-          placeholder="Max Price"
+          placeholder="Max Rent (₹)"
           type="number"
           min="0"
           value={filters.max_price}

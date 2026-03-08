@@ -83,7 +83,7 @@ class PropertyCreate(BaseModel):
     description: str = Field(min_length=20, max_length=2000)
     location: str = Field(min_length=2, max_length=120)
     price: float = Field(gt=0)
-    property_type: Literal["Apartment", "House", "Studio", "Villa", "Condo"]
+    property_type: Literal["Flat", "Independent House", "PG", "Villa", "Studio", "Builder Floor"]
     bedrooms: int = Field(ge=0, le=20)
     bathrooms: int = Field(ge=0, le=20)
     amenities: List[str] = []
@@ -95,7 +95,7 @@ class PropertyUpdate(BaseModel):
     description: str = Field(min_length=20, max_length=2000)
     location: str = Field(min_length=2, max_length=120)
     price: float = Field(gt=0)
-    property_type: Literal["Apartment", "House", "Studio", "Villa", "Condo"]
+    property_type: Literal["Flat", "Independent House", "PG", "Villa", "Studio", "Builder Floor"]
     bedrooms: int = Field(ge=0, le=20)
     bathrooms: int = Field(ge=0, le=20)
     amenities: List[str] = []
