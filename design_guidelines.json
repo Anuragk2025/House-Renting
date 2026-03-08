@@ -1,0 +1,159 @@
+{
+  "identity": {
+    "name": "HouseHunt",
+    "tone": "Quiet Luxury, Trustworthy, Seamless, High-End",
+    "archetype": "Jewel & Luxury mixed with Organic & Earthy",
+    "description": "A premium real estate platform that feels like an architectural magazine. It prioritizes high-quality imagery, white space, and elegant typography over clutter."
+  },
+  "typography": {
+    "primary_font": "Manrope",
+    "secondary_font": "Playfair Display",
+    "h1": "font-serif text-5xl md:text-7xl font-medium tracking-tight leading-[1.1]",
+    "h2": "font-serif text-4xl md:text-5xl font-normal tracking-tight",
+    "h3": "font-serif text-2xl md:text-3xl font-normal",
+    "body": "font-sans text-base md:text-lg text-stone-600 leading-relaxed",
+    "small": "font-sans text-sm font-medium tracking-wide uppercase text-stone-500",
+    "google_fonts_import": "https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap"
+  },
+  "colors": {
+    "background": {
+      "default": "#FDFCF8",
+      "paper": "#FFFFFF",
+      "subtle": "#F5F5F4"
+    },
+    "text": {
+      "primary": "#1C1917",
+      "secondary": "#57534E",
+      "muted": "#A8A29E",
+      "inverse": "#FFFFFF"
+    },
+    "brand": {
+      "primary": "#064E3B",
+      "primary_foreground": "#FFFFFF",
+      "secondary": "#D97706",
+      "accent": "#F59E0B"
+    },
+    "status": {
+      "success": "#10B981",
+      "error": "#EF4444",
+      "warning": "#F59E0B",
+      "info": "#3B82F6"
+    },
+    "tailwind_extension": {
+      "colors": {
+        "stone": {
+            "50": "#fafaf9",
+            "100": "#f5f5f4",
+            "900": "#1c1917"
+        },
+        "emerald": {
+            "900": "#064e3b"
+        },
+        "amber": {
+            "600": "#d97706"
+        }
+      }
+    }
+  },
+  "spacing": {
+    "container": "container mx-auto px-4 md:px-6 lg:px-8 max-w-7xl",
+    "section_padding": "py-20 md:py-32",
+    "element_gap": "gap-6 md:gap-12"
+  },
+  "visual_enhancers": {
+    "glassmorphism": "bg-white/70 backdrop-blur-xl border border-white/40 shadow-sm",
+    "card_style": "bg-white border border-stone-100 shadow-[0_2px_8px_rgba(0,0,0,0.04)] hover:shadow-[0_8px_24px_rgba(0,0,0,0.08)] transition-all duration-500 ease-out",
+    "input_style": "bg-transparent border-b border-stone-200 focus:border-emerald-900 px-0 rounded-none transition-colors",
+    "button_primary": "bg-emerald-900 text-white hover:bg-emerald-800 rounded-sm px-8 py-3 font-medium transition-all shadow-md hover:shadow-lg",
+    "button_outline": "border border-emerald-900 text-emerald-900 hover:bg-emerald-50 rounded-sm px-8 py-3 font-medium transition-all"
+  },
+  "layout_strategies": {
+    "landing": {
+      "hero": "Full screen height, text overlay bottom-left or center. Image must be dark enough for white text or use gradient overlay.",
+      "grid": "Bento Grid: Mix of 1x1, 2x1, and 2x2 cells. Asymmetrical.",
+      "footer": "Massive typography for links. Dark emerald background."
+    },
+    "dashboard": {
+      "structure": "Sidebar navigation (fixed left), top header (search/profile), main content area (scrollable).",
+      "cards": "Clean, white background, minimal border. KPIs top-left.",
+      "tables": "Simple, no vertical borders. Row hover effects."
+    },
+    "listings": {
+      "card": "Image focused (aspect-ratio 4/3 or 1/1). Content below image. Minimal icons for bed/bath."
+    }
+  },
+  "image_urls": {
+    "hero_background": [
+      {
+        "url": "https://images.unsplash.com/photo-1757924461488-ef9ad0670978?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA2MTJ8MHwxfHNlYXJjaHwxfHxtb2Rlcm4lMjBsdXh1cnklMjBsaXZpbmclMjByb29tJTIwc3VubGl0fGVufDB8fHx8MTc3Mjk2MzAyNHww&ixlib=rb-4.1.0&q=85",
+        "alt": "Sunlit modern luxury living room",
+        "category": "hero"
+      },
+       {
+        "url": "https://images.unsplash.com/photo-1708113388262-17fdf0e21205?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA2MTJ8MHwxfHNlYXJjaHwyfHxtb2Rlcm4lMjBsdXh1cnklMjBsaXZpbmclMjByb29tJTIwc3VubGl0fGVufDB8fHx8MTc3Mjk2MzAyNHww&ixlib=rb-4.1.0&q=85",
+        "alt": "Living room with furniture and window",
+        "category": "hero_alternate"
+      }
+    ],
+    "property_exteriors": [
+      {
+        "url": "https://images.pexels.com/photos/17174768/pexels-photo-17174768.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "alt": "Contemporary luxury villa",
+        "category": "listing"
+      },
+      {
+        "url": "https://images.pexels.com/photos/18435276/pexels-photo-18435276.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "alt": "Geometric modern building",
+        "category": "listing"
+      }
+    ],
+    "people": [
+      {
+        "url": "https://images.unsplash.com/photo-1758523671893-0ba21cf4260f?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2Njd8MHwxfHNlYXJjaHwyfHxoYXBweSUyMGZhbWlseSUyMG1vdmluZyUyMGludG8lMjBuZXclMjBob21lfGVufDB8fHx8MTc3Mjk2MzAyNHww&ixlib=rb-4.1.0&q=85",
+        "alt": "Couple with moving boxes",
+        "category": "testimonial"
+      },
+      {
+        "url": "https://images.pexels.com/photos/30004366/pexels-photo-30004366.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "alt": "Team of real estate agents",
+        "category": "team"
+      }
+    ],
+    "abstract_logos": [
+         {
+        "url": "https://images.unsplash.com/photo-1559051668-e1fa58f25786?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1NTZ8MHwxfHNlYXJjaHwxfHxtaW5pbWFsaXN0JTIwY29tcGFueSUyMGxvZ28lMjB3aGl0ZSUyMGJhY2tncm91bmR8ZW58MHx8fHwxNzcyOTYzMDI2fDA&ixlib=rb-4.1.0&q=85",
+        "alt": "Abstract white textile shape",
+        "category": "partner_logo"
+      }
+    ]
+  },
+  "component_instructions": {
+    "buttons": "Do not use default rounded-md. Use rounded-sm for a sharper, more architectural feel. Add slight letter-spacing.",
+    "cards": "Avoid heavy shadows. Use 1px borders in stone-200. On hover, lift slightly.",
+    "navigation": "Use a sticky glassmorphic header. Links should have a hover underline animation (left to right).",
+    "forms": "Inputs should feel spacious. Increase padding. Use floating labels if possible, or distinct uppercase labels."
+  },
+  "instructions_to_main_agent": [
+    "Install 'lucide-react' for icons.",
+    "Update tailwind.config.js to include the custom colors (emerald-900, stone-50, etc) and fonts.",
+    "Import the Google Fonts in index.css.",
+    "Use the provided image URLs for specific sections. Do not use placeholders.",
+    "Ensure the dashboard is responsive. Sidebar should collapse to a hamburger menu on mobile.",
+    "Implement a 'Favorites' or 'Shortlist' feature using local state/storage for the MVP.",
+    "For the 'Booking' flow, use a Shadcn Dialog for the request form.",
+    "Use 'sonner' for all notifications (success/error).",
+    "Ensure all interactive elements have data-testid attributes."
+  ],
+  "universal_guidelines": [
+    "Dark colors look good when used independently without gradients.",
+    "Don't make generic centered layouts.",
+    "Create depth through layered design elements with z-index hierarchy.",
+    "Use glass-morphism effects with backdrop filters.",
+    "Every interaction needs micro-animations.",
+    "Use 2-3x more spacing than feels comfortable.",
+    "Missing categories (especially sponsor logos) = use placeholder text or icons, do not break.",
+    "Prioritize using pre-existing components from src/components/ui.",
+    "Components MUST use named exports.",
+    "Pages MUST use default exports."
+  ]
+}
